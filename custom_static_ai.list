@@ -62,4 +62,6 @@ DOMAIN-SUFFIX,teams.microsoft.com
 DOMAIN-SUFFIX,events.data.microsoft.com
 DOMAIN-SUFFIX,m365.cloud.microsoft
 DOMAIN,config.edge.skype.com
+DOMAIN-SUFFIX,svc.cloud.microsoft
+DOMAIN,ecs.office.com
 
