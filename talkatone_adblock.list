@@ -1,6 +1,11 @@
-# 自动更新时间: 2026-12-04 04:34:08
+# 自动更新时间: 2026-12-05 10:30:19
 
 # === Talkatone AdBlock Rules ===
+DOMAIN-SUFFIX,blueduckredapple.com
+DOMAIN-SUFFIX,lazybumblebee.com
+DOMAIN-SUFFIX,appgrowth.com
+DOMAIN-SUFFIX,everestop.io
+DOMAIN-SUFFIX,bidmachine.io
 DOMAIN-SUFFIX,eqt-gc.rendering.sharethrough.com
 DOMAIN-SUFFIX,sdkc.vervegroupinc.net
 DOMAIN-SUFFIX,api.nextgen.verve.net
