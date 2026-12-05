@@ -1,4 +1,4 @@
-# 自动更新时间: 2026-12-05 14:52:12
+# 自动更新时间: 2026-12-05 15:02:38
 
 # === User Custom AI Rules ===
 # > Chrome 问问 Gemini / Google AI 组件强代理补全
@@ -57,6 +57,8 @@ DOMAIN-SUFFIX,teams.microsoft.com
 DOMAIN-SUFFIX,events.data.microsoft.com
 DOMAIN-SUFFIX,m365.cloud.microsoft
 DOMAIN,config.edge.skype.com
+DOMAIN-SUFFIX,svc.cloud.microsoft
+DOMAIN,ecs.office.com
 
 # ------------------ OpenAI ------------------
 DOMAIN,browser-intake-datadoghq.com
