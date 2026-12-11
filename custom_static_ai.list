@@ -42,6 +42,7 @@ DOMAIN-SUFFIX,manus-api.im
 # > Antigravity 
 DOMAIN-SUFFIX,antigravity-unleash.goog
 DOMAIN-KEYWORD,antigravity
+DOMAIN-SUFFIX,aistudio.google.com
 
 # > Microsoft Copilot 核心精准分流 (防子域名漏网直连)
 DOMAIN-KEYWORD,copilot
