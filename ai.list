@@ -1,4 +1,4 @@
-# 自动更新时间: 2026-12-25 08:20:43
+# 自动更新时间: 2026-12-26 08:11:39
 
 # === User Custom AI Rules ===
 # > Chrome 问问 Gemini / Google AI 组件强代理补全
@@ -126,12 +126,11 @@ IP-ASN,14061
 
 # ------------------ MetaCubeX ------------------
 DOMAIN-SUFFIX,agentclientprotocol.com
+DOMAIN-SUFFIX,ai.dev
+DOMAIN-SUFFIX,ai.google.dev
 DOMAIN-SUFFIX,ai.meta.com
 DOMAIN-SUFFIX,ai.studio
-DOMAIN-SUFFIX,aicode.googleapis.com
-DOMAIN-SUFFIX,aida.googleapis.com
 DOMAIN-SUFFIX,aidemos.meta.com
-DOMAIN-SUFFIX,aisandbox-pa.googleapis.com
 DOMAIN-SUFFIX,ant.dev
 DOMAIN-SUFFIX,anthropic.team
 DOMAIN-SUFFIX,antigravity.google
@@ -197,10 +196,8 @@ DOMAIN-SUFFIX,envatousercontent.com
 DOMAIN-SUFFIX,flow.google
 DOMAIN-SUFFIX,g.ai
 DOMAIN-SUFFIX,gateway.ai.cloudflare.com
-DOMAIN-SUFFIX,geller-pa.googleapis.com
 DOMAIN-SUFFIX,gemini.gstatic.com
 DOMAIN-SUFFIX,gemma.ai
-DOMAIN-SUFFIX,generativelanguage.googleapis.com
 DOMAIN-SUFFIX,githubcopilot.com
 DOMAIN-SUFFIX,grazie.ai
 DOMAIN-SUFFIX,grazie.aws.intellij.net
@@ -218,7 +215,6 @@ DOMAIN-SUFFIX,kimi.ai
 DOMAIN-SUFFIX,kiro.dev
 DOMAIN-SUFFIX,kling.ai
 DOMAIN-SUFFIX,labs.google
-DOMAIN-SUFFIX,labstailwind.pa.googleapis.com
 DOMAIN-SUFFIX,langchain.com
 DOMAIN-SUFFIX,liveperson.net
 DOMAIN-SUFFIX,llama.com
@@ -269,7 +265,6 @@ DOMAIN-SUFFIX,qoder.com
 DOMAIN-SUFFIX,qwen.ai
 DOMAIN-SUFFIX,qwen.com
 DOMAIN-SUFFIX,qwenlm.ai
-DOMAIN-SUFFIX,robinfrontend-pa.googleapis.com
 DOMAIN-SUFFIX,searchgpt.com
 DOMAIN-SUFFIX,sider.ai
 DOMAIN-SUFFIX,sora.com
@@ -294,6 +289,9 @@ DOMAIN-SUFFIX,windsurf.com
 DOMAIN-SUFFIX,youmind.ai
 DOMAIN-SUFFIX,youmind.com
 DOMAIN-SUFFIX,youmind.site
+DOMAIN,aicode.googleapis.com
+DOMAIN,aida.googleapis.com
+DOMAIN,aisandbox-pa.googleapis.com
 DOMAIN,antigravity-pa.googleapis.com
 DOMAIN,antigravity.googleapis.com
 DOMAIN,antigravity.static.usercontent.goog
@@ -306,7 +304,10 @@ DOMAIN,copilot-telemetry.githubusercontent.com
 DOMAIN,copilot-workspace.githubnext.com
 DOMAIN,copilotprodattachments.blob.core.windows.net
 DOMAIN,daily-cloudcode-pa.googleapis.com
+DOMAIN,geller-pa.googleapis.com
+DOMAIN,generativelanguage.googleapis.com
 DOMAIN,http-intake.logs.us5.datadoghq.com
+DOMAIN,labstailwind.pa.googleapis.com
 DOMAIN,notebooklm-pa.googleapis.com
 DOMAIN,notebooklm.googleapis.com
 DOMAIN,openai.qualtrics.com
@@ -314,4 +315,5 @@ DOMAIN,openaiassets.blob.core.windows.net
 DOMAIN,ppl-ai-file-upload.s3.amazonaws.com
 DOMAIN,pplx-res.cloudinary.com
 DOMAIN,production-copilot-host-westus.webpubsub.azure.com
+DOMAIN,robinfrontend-pa.googleapis.com
 DOMAIN-REGEX,^chatgpt-async-webps-prod-\s+-\d+\.webpubsub\.azure\.com$
